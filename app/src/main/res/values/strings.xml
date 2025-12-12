@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">HomeFitPoints</string>
+    <string name="home_title">Entrena en Casa</string>
+    <string name="routine_beginner_fullbody_5min_name">Cuerpo Completo (5 min)</string>
+    <string name="routine_beginner_fullbody_5min_desc">Activa todo tu cuerpo rápidamente.</string>
+    <string name="routine_beginner_core_10min_name">Core Básico (10 min)</string>
+    <string name="routine_beginner_core_10min_desc">Fortalece abdomen y espalda baja.</string>
+    <string name="routine_intermediate_strength_15min_name">Fuerza Intermedia</string>
+    <string name="routine_intermediate_strength_15min_desc">Gana músculo con peso corporal.</string>
+    <string name="routine_advanced_fullbody_20min_name">Desafío Espartano</string>
+    <string name="routine_advanced_fullbody_20min_desc">Solo para expertos. Resistencia total.</string>
+    <string name="routine_intermediate_cardio_10min_name">Cardio Quema-Grasa</string>
+    <string name="routine_intermediate_cardio_10min_desc">Eleva tu ritmo cardíaco al máximo.</string>
+
+    <string name="level_beginner">Nivel Principiante</string>
+    <string name="level_intermediate">Nivel Intermedio</string>
+    <string name="level_advanced">Nivel Avanzado</string>
+    <string name="exercises_list">Ejercicios incluidos:</string>
+    <string name="start_routine">Iniciar Rutina</string>
+    <string name="warning_images_download">Estás usando datos móviles.\nSe descargarán las imágenes de los ejercicios.</string>
+    <string name="continue_button">Continuar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="squats_name">Sentadillas</string>
+    <string name="pushups_name">Lagartijas</string>
+    <string name="plank_name">Plancha</string>
+    <string name="lunges_name">Zancadas</string>
+    <string name="error_title">Atención</string>
+    <string name="ok">OK</string>
+
+
+    <string name="status_locked">Bloqueado (%1$d pts necesarios)</string>
+    <string name="next_exercise">Siguiente</string>
+    <string name="squats_desc">Mantén la espalda recta y baja hasta romper el paralelo.</string>
+    <string name="pushups_desc">Baja el pecho hasta el suelo manteniendo el cuerpo rígido.</string>
+    <string name="plank_desc">Mantén la posición estática apretando el abdomen.</string>
+    <string name="lunges_desc">Da un paso largo y baja la rodilla trasera hacia el suelo.</string>
+    <string name="burpees_desc">Flexión, salto y repite. El ejercicio total.</string>
+    <string name="rest_title">Descanso</string>
+    <string name="skip_rest">Saltar descanso</string>
+    <string name="congrats_title">¡Felicidades!</string>
+    <string name="routine_completed_msg">¡Rutina completada con éxito!</string>
+    <string name="points_earned">Has ganado %d puntos</string>
+    <string name="go_home">Volver al Inicio</string>
+
+    <string name="burpees_name">Burpees</string>
+    <string name="jumping_jacks_name">Saltos de Tijera</string>
+    <string name="situps_name">Abdominales</string>
+    <string name="mountain_climbers_name">Escaladores</string>
+    <string name="deadlift_name">Peso Muerto</string>
+    <string name="benchpress_name">Press de Banca</string>
+    <string name="high_knees_name">Rodillas Altas</string>
+    <string name="glute_bridge_name">Puente de Glúteo</string>
+    <string name="jumping_jacks_desc">Salta abriendo piernas y brazos coordinadamente.</string>
+    <string name="situps_desc">Eleva el tronco usando la fuerza abdominal.</string>
+    <string name="mountain_climbers_desc">Lleva las rodillas al pecho en posición de plancha.</string>
+    <string name="deadlift_desc">Levanta el peso manteniendo la espalda neutra.</string>
+    <string name="benchpress_desc">Empuja el peso hacia arriba desde el pecho.</string>
+    <string name="high_knees_desc">Corre en el sitio elevando mucho las rodillas.</string>
+    <string name="glute_bridge_desc">Eleva la cadera contrayendo los glúteos al máximo.</string>
+    <string name="unknown_routine">Rutina sin nombre</string>
+    <string name="no_description">Sin descripción disponible.</string>
+    <string name="unknown_exercise">Ejercicio</string>
+    <string name="loading">Cargando...</string>
+
+    <string name="error_no_internet">Sin conexión a internet</string>
+    <string name="no_connection_desc">No podemos cargar tu rutina sin internet. Por favor verifica tu conexión WiFi o datos móviles.</string>
+    <string name="retry_button">Reintentar</string>
+    <string name="warning_data">Estás usando datos móviles. Esta acción consume datos.</string>
+    <string name="progress_title">Tu Progreso</string>
+    <string name="workouts_count">Rutinas</string>
+    <string name="empty_title">¡Aún no hay datos!</string>
+    <string name="btn_go_train">IR A ENTRENAR</string>
+    <string name="points_total">Puntos Totales</string>
+
+    <string name="level_current">Nivel Actual</string>
+    <string name="level_expert">¡Nivel Experto!</string>
+    <string name="level_max">¡Máximo nivel alcanzado!</string>
+    <string name="points_missing">Faltan %d pts para subir</string>
+
+    <string name="chart_week">Tu Semana</string>
+    <string name="chart_favorites">Tus Favoritos</string>
+
+    <string name="profile_title">Perfil</string>
+    <string name="profile_default_name">Invitado Fitness</string>
+
+    <string name="profile_age">Edad</string>
+    <string name="profile_weight">Peso</string>
+    <string name="profile_height">Altura</string>
+
+    <string name="profile_goal">Mi Objetivo</string>
+    <string name="goal_weight">Bajar Peso</string>
+    <string name="goal_muscle">Músculo</string>
+    <string name="goal_endurance">Resistencia</string>
+
+    <string name="profile_login">Iniciar sesión o crear cuenta</string>
+    <string name="logout_btn">Cerrar Sesión</string>
+
+    <string name="profile_edit">EDITAR DATOS</string>
+    <string name="profile_edit_title">Actualizar Perfil</string>
+    <string name="profile_name_ph">Tu Nombre</string>
+    <string name="profile_ph_weight">Peso (kg)</string>
+    <string name="profile_ph_height">Altura (cm)</string>
+
+    <string name="save">Guardar</string>
+    <string name="login_title">Bienvenido</string>
+    <string name="login_email_ph">Correo electrónico</string>
+    <string name="login_pass_ph">Contraseña</string>
+    <string name="login_btn">INICIAR SESIÓN</string>
+    <string name="login_toggle_signup">¿No tienes cuenta? Regístrate</string>
+    <string name="login_error_empty">Por favor llena todos los campos</string>
+
+    <string name="signup_title">Crear Cuenta</string>
+    <string name="signup_btn">REGISTRARSE</string>
+    <string name="signup_toggle_login">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <string name="error_invalid_email">El formato del correo no es correcto.</string>
+    <string name="error_wrong_password">La contraseña es incorrecta.</string>
+    <string name="error_user_not_found">No existe una cuenta con este correo.</string>
+    <string name="error_email_already_in_use">Este correo ya está registrado por otro usuario.</string>
+    <string name="error_weak_password">La contraseña es muy débil (mínimo 6 caracteres).</string>
+    <string name="error_network">Error de red. Verifica tu conexión.</string>
+    <string name="error_generic">Ocurrió un error desconocido. Inténtalo de nuevo.</string>
+
+    <string-array name="days_of_week">
+        <item>D</item>
+        <item>L</item>
+        <item>M</item>
+        <item>Mi</item>
+        <item>J</item>
+        <item>V</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="status_connecting">Conectando...</string>
+    <string name="status_creating_account">Creando cuenta...</string>
+
+    <string name="validate_write_email">Escribe tu correo</string>
+    <string name="validate_write_pass">Escribe tu contraseña</string>
+    <string name="validate_required">Campo requerido</string>
+    <string name="validate_invalid_email">Correo inválido</string>
+    <string name="validate_pass_length">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="msg_no_exercises">No hay ejercicios configurados</string>
+    <string name="routine_status_locked">Bloqueado (%d pts necesarios)</string>
+    <string name="routine_status_available">Disponible • %d min</string>
+</resources>

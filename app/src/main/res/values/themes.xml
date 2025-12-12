@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.HomeFitPointsAndroid" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/primary_orange</item>
+
+        <item name="android:statusBarColor">@android:color/white</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <style name="Theme.HomeFitPointsAndroid" parent="Base.Theme.HomeFitPointsAndroid" />
+
+    <style name="Theme.HomeFitPointsAndroid.Launcher" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/primary_orange</item>
+        <item name="android:statusBarColor">@color/primary_orange</item>
+    </style>
+
+</resources>

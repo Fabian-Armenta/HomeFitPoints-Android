@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/viewSpacer"
+        android:layout_width="10dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View
+        android:id="@+id/viewBar"
+        android:layout_width="10dp"
+        android:layout_height="0dp"
+        android:layout_weight="0"
+        android:background="@drawable/bg_bar_rounded" />
+
+    <TextView
+        android:id="@+id/tvDay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="D"
+        android:textColor="@color/secondary_medium_gray"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+</LinearLayout>
